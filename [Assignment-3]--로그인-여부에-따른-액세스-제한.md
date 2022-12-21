@@ -6,7 +6,54 @@
 
 ### 1. 토큰여부에 따라 액세스 제한하기
 - PrivateRoute : 토큰이 없다면 로그인 페이지로 리다이렉트, 있다면 자식라우터가(`Todo`) 라우팅 되도록함
+```javascript
+import {Navigate} from "react-router-dom";
+import {getToken} from "../utils/authToken";
+
+const PrivateRoute = ({children}) => {
+  const isLogined = getToken();
+  return isLogined !== null ? children : <Navigate to="/" />;
+};
+
+export default PrivateRoute;
+```
 - PublicRoute : 토큰이 없다면 자식라우터가(`Auth`) 라우팅되도록하고, 있다면 todo 페이지로 리다이렉트
+```javascript
+import {Navigate} from "react-router-dom";
+import {getToken} from "../utils/authToken";
+
+const PublicRoute = ({children}) => {
+  const isLogined = getToken();
+  return isLogined !== null ? <Navigate to="/todo" /> : children;
+};
+
+export default PublicRoute;
+```
+
+- router 에서 public 라우터에는 로그인페이지를, private 라우터에는 todo 페이지를 자식으로 둔다
+```javascript
+...
+
+      <Route
+        path="/"
+        element={
+          <PublicRoute>
+            <Auth />
+          </PublicRoute>
+        }
+      />
+      <Route
+        path="/todo"
+        element={
+          <PrivateRoute>
+            <Todo />
+          </PrivateRoute>
+        }
+      />
+...
+
+
+```
 
 > 🚩commit : https://github.com/JiyoonZ/week1-auth-todo/commit/eac4e063cb080911a07f8c7835a8e47779c50ef1 <br/>
 📄 src/routes/PrivateRoute.js <br/>
