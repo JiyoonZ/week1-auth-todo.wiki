@@ -6,13 +6,35 @@
 ### 1. 토큰 세팅하기
 - util/authToken.js 에서 토큰을 로컬스토리지에 저장/삭제 및 토큰 받아오기
 
+📄 util/authToken.js <br/>
+- `getToken`, `setToken`, `removeToken`
+```javascript
+
+const storage = window.localStorage;
+
+export const TOKEN_KEY = 'auth-token';
+
+export const setToken = (value) => {
+  storage.setItem(TOKEN_KEY, value);
+};
+
+export const getToken = () => {
+  const token = storage.getItem(TOKEN_KEY);
+  return token;
+};
+
+export const removeToken = () => {
+  storage.removeItem(TOKEN_KEY);
+};
+```
+> 🚩 commit : https://github.com/JiyoonZ/week1-auth-todo/commit/7b93487798cc0c52bf6a3513196263d0450d5b53 <br/>
+📄 util/authToken.js<br/>
+
 ### 2. 로그인/회원가입 api
 - axios 라이브러리 사용 : 모든 요청마다 토큰을 담아서 보내기 ( util/authToken.js/getToken 함수사용)
 - 로그인/회원가입 api 작성하기
 
-
 > 🚩 commit : https://github.com/JiyoonZ/week1-auth-todo/commit/168575e61c3fa10bbae5746d9b6e39f6c74286d5 <br/>
-📄 util/authToken.js/getToken <br/>
 📄 api/axios.js <br/>
 📄 api/api.js <br/>
 
@@ -21,5 +43,8 @@
 - 로그인 api 호출 성공시 받은 JWT 토큰을 로컬스토리지에 세팅 
 - todo로 경로 이동하기 
 
+```
+
+```
 > 🚩 commit : https://github.com/JiyoonZ/week1-auth-todo/commit/7b93487798cc0c52bf6a3513196263d0450d5b53 <br/>
 📄 components/authForms.js/<br/>
