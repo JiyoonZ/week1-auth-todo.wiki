@@ -8,6 +8,7 @@
 
 ## 1. 이메일-비밀번호 유효성검사
 - 회원가입시 비밀번호 확인 검사
+
 📄 src/utils/validation.js
 - `validation` : 로그인시 유효성 검사
 - `validationSignUp` : 회원가입시 비밀번호 이중확인
