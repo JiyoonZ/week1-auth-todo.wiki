@@ -47,7 +47,7 @@ export const removeToken = () => {
 - input 양식을 제출했을때 
 - 기존회원 : 로그인 요청 보내기, 토큰 로컬스토리지에 저장, todo로 리다이렉트
 - 신규회원 : 회원가입 요청 보내기, 로그인-회원가입페이지를 구분하는 상태를 변경, root 경로로 이동
-```
+```javascript
   const sumbitHandler = async (evt) => {
     evt.preventDefault();
     const postVal = { email: values.email, password: values.password };
