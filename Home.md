@@ -1,1 +1,2 @@
-Welcome to the week1-auth-todo wiki!
+1주차 과제
+동료학습을 통해서 팀에서 생각한 원티드 프리온보딩 프론트엔드 인턴십 선발 과제의 Best Pratice를 만들고 제출
