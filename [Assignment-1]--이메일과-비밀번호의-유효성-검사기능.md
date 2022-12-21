@@ -11,7 +11,8 @@
 📄 src/utils/validation.js
 - `validation` : 로그인시 유효성 검사
 - `validationSignUp` : 회원가입시 비밀번호 이중확인
-```
+
+```javascript
 /**
  * 로그인시 아이디와 비밀번호 유효성검사
  * @param values email과 password 값을 가지는 객체
@@ -48,7 +49,8 @@ export const validationSignUp = (values) => {
 
 📄 Auth.js
 - `existUser` 라는 기존회원 여부를 `상태관리`하여 로그인/회원가입 페이지를 구분
-```
+
+```javascript
  // 기존 회원인지 판단
   const [existUser, setExistUser] = useState(true);
   /**
@@ -63,7 +65,8 @@ export const validationSignUp = (values) => {
 - `disabledHandler` 함수 
   - 유효성검사가 통과되었다는 가정하에
   - 기존회원이라면 활성화, 신규회원이라면 비밀번호 확인 검사까지 진행 => 통과했다면 활성화
-```
+
+```javascript
   const disabledHandler = () => {
     if (validation(values)) {
       return existUser ? false : validationSignUp(values) ? false : true;
