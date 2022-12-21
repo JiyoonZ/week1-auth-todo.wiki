@@ -3,7 +3,19 @@
 - 로그인 API는 로그인이 성공했을 시 Response Body에 JWT를 포함해서 응답합니다.
 - 응답받은 JWT는 로컬 스토리지에 저장해주세요
 
-### 1. 토큰관련 세팅하기 (axios 사용)
-- 토큰을 저장, 받기, 삭제하는 기능을 따로 분리하기 
-- api 호출시 사용하는 axios 라이브러리를 사용 => 모든 요청에 토큰을 넣어서 보내도록한다.
-  - 토큰 여부에따라 url 액세스를 제한하기하기 
+### 1. 토큰 세팅하기
+- util/authToken.js 에서 토큰을 로컬스토리지에 저장/삭제 및 토큰 받아오기
+
+### 2. 로그인/회원가입 api
+- axios 라이브러리 사용 : 모든 요청마다 토큰을 담아서 보내기 ( util/authToken.js/getToken 함수사용)
+- 로그인/회원가입 api 작성하기
+
+
+🏁 https://github.com/JiyoonZ/week1-auth-todo/commit/168575e61c3fa10bbae5746d9b6e39f6c74286d5
+
+### 3. 로그인 페이지에서 회원가입/로그인 
+- 회원가입 api 호출
+- 로그인 api 호출 성공시 받은 JWT 토큰을 로컬스토리지에 세팅 
+- todo로 경로 이동하기 
+
+🏁 https://github.com/JiyoonZ/week1-auth-todo/commit/7b93487798cc0c52bf6a3513196263d0450d5b53
