@@ -11,11 +11,15 @@
 - 로그인/회원가입 api 작성하기
 
 
-🏁 https://github.com/JiyoonZ/week1-auth-todo/commit/168575e61c3fa10bbae5746d9b6e39f6c74286d5
+> 🚩 commit : https://github.com/JiyoonZ/week1-auth-todo/commit/168575e61c3fa10bbae5746d9b6e39f6c74286d5 <br/>
+📄 util/authToken.js/getToken <br/>
+📄 api/axios.js <br/>
+📄 api/api.js <br/>
 
 ### 3. 로그인 페이지에서 회원가입/로그인 
 - 회원가입 api 호출
 - 로그인 api 호출 성공시 받은 JWT 토큰을 로컬스토리지에 세팅 
 - todo로 경로 이동하기 
 
-🏁 https://github.com/JiyoonZ/week1-auth-todo/commit/7b93487798cc0c52bf6a3513196263d0450d5b53
+> 🚩 commit : https://github.com/JiyoonZ/week1-auth-todo/commit/7b93487798cc0c52bf6a3513196263d0450d5b53> <br/>
+📄 components/authForms.js/<br/>
