@@ -21,5 +21,5 @@
 - 로그인 api 호출 성공시 받은 JWT 토큰을 로컬스토리지에 세팅 
 - todo로 경로 이동하기 
 
-> 🚩 commit : https://github.com/JiyoonZ/week1-auth-todo/commit/7b93487798cc0c52bf6a3513196263d0450d5b53> <br/>
+> 🚩 commit : https://github.com/JiyoonZ/week1-auth-todo/commit/7b93487798cc0c52bf6a3513196263d0450d5b53 <br/>
 📄 components/authForms.js/<br/>
