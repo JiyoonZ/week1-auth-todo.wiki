@@ -12,3 +12,9 @@
 📄 src/routes/PrivateRoute.js <br/>
 📄 src/routes/PublicRoute.js <br/>
 📄 src/routes/Router.js <br/>
+
+### 2. 로그아웃 기능 추가하기
+- 로그아웃 버튼 클릭시 토큰 삭제
+- root 경로로 리다이렉트하기
+> 🚩commit : https://github.com/JiyoonZ/week1-auth-todo/commit/c4fe632b9f41cae451258657cba760bd9c750289 <br/>
+📄 src/pages/Todo.js
