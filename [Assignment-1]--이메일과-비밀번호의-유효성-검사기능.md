@@ -8,10 +8,14 @@
 
 1. 이메일-비밀번호 유효성검사
 > 회원가입시 비밀번호 확인 검사
+
 https://github.com/JiyoonZ/week1-auth-todo/commit/6411e0dd8104e4aa22d636d23bdf0a8539140807
 
 
 2. 입력된 이메일과 비밀번호가 위 조건을 만족할때만 버튼이 활성화
 > 기존회원과 신규회원을 나누고 조건에 따라 버튼을 활성화 시킴
-https://github.com/JiyoonZ/week1-auth-todo/commit/befa04d90e8c6dab708d5de08bed34072a366263
+> Auth.js 페이지컴포넌트에서 AuthForm.js 컴포넌트를 기존회원 신규회원 여부에따라 다르게 렌더링
+
+Auth 페이지컴포넌트 : https://github.com/JiyoonZ/week1-auth-todo/commit/767a5e51ced2917d65883aeebf8bee284032cdb7
+AuthForm: https://github.com/JiyoonZ/week1-auth-todo/commit/befa04d90e8c6dab708d5de08bed34072a366263
 
