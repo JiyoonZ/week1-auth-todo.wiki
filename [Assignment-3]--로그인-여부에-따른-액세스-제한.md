@@ -5,6 +5,8 @@
 
 
 ### 1. 토큰여부에 따라 액세스 제한하기
+
+📄 src/routes/PrivateRoute.js
 - PrivateRoute : 토큰이 없다면 로그인 페이지로 리다이렉트, 있다면 자식라우터가(`Todo`) 라우팅 되도록함
 ```javascript
 import {Navigate} from "react-router-dom";
@@ -17,6 +19,8 @@ const PrivateRoute = ({children}) => {
 
 export default PrivateRoute;
 ```
+
+📄 src/routes/PublicRoute.js
 - PublicRoute : 토큰이 없다면 자식라우터가(`Auth`) 라우팅되도록하고, 있다면 todo 페이지로 리다이렉트
 ```javascript
 import {Navigate} from "react-router-dom";
@@ -30,6 +34,7 @@ const PublicRoute = ({children}) => {
 export default PublicRoute;
 ```
 
+📄 src/routes/router.js
 - router 에서 public 라우터에는 로그인페이지를, private 라우터에는 todo 페이지를 자식으로 둔다
 ```javascript
 ...
